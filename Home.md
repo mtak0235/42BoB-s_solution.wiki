@@ -16,5 +16,7 @@
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Commit-Template)
 # Project Process And Minutes of Meeting
 [click](https://trello.com/b/47i40rPd/bobs)
+# Pages list
+[click](https://github.com/mtak0235/42BoB-s_solution/wiki/pages-list)
 # Repository
 [click](https://github.com/42BoB-s/42BoB-s_solution/tree/main/src/main/java/bobs)
