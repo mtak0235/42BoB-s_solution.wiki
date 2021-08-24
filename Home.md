@@ -12,12 +12,14 @@
 
 # ERD
 
+[erd](https://docs.google.com/document/d/1YiHjCSdIB_7Gc704VYY6P1ulgaIa1Oo5InZrEww38Rc/edit?usp=sharing)
+
 # Commit Template
 
 # Project Process And Minutes of Meeting
 
-https://trello.com/b/47i40rPd/bobs
+[click](https://trello.com/b/47i40rPd/bobs)
 
 # Repository
 
-https://github.com/42BoB-s/42BoB-s_solution/tree/main/src/main/java/bobs
+[click](https://github.com/42BoB-s/42BoB-s_solution/tree/main/src/main/java/bobs)
