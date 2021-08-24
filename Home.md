@@ -6,6 +6,8 @@
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Sequence-Diagram)
 # Environment settings
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Environment-settings)
+# Business logic
+[click](https://github.com/mtak0235/42BoB-s_solution/wiki/Business-logic)
 # Sequence Diagram
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Sequence-Diagram)
 # ERD
