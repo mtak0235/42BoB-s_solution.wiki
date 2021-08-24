@@ -1,7 +1,7 @@
 # 42BoBs
 
 * Innovation Academy Web Service ,Finding a friend to eat with.
-  https://3.37.110.111:8443/login
+* [42BoBs](https://3.37.110.111:8443/login)
 # Direcotory structure
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Sequence-Diagram)
 # Environment settings
