@@ -1,3 +1,4 @@
+![image-20210824160858343](https://user-images.githubusercontent.com/48946398/130606235-64f8de5b-1cb7-414c-853e-0f36b60aaaa4.png)
 * Controller
 
 Managing Controllers which interprets user input and transform it into a model.
