@@ -3,7 +3,7 @@
 * Innovation Academy Web Service ,Finding a friend to eat with.
 * [42BoBs](https://3.37.110.111:8443/login)
 # Direcotory structure
-[click](https://github.com/mtak0235/42BoB-s_solution/wiki/Direcotory-structure)
+[click](https://github.com/mtak0235/42BoB-s_solution/wiki/Directory-structure)
 # Environment settings
 [click](https://github.com/mtak0235/42BoB-s_solution/wiki/Environment-settings)
 # Business logic
